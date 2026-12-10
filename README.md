@@ -2,7 +2,9 @@
 
 Landing page de portfólio para uma marca fictícia de nutrição para aquários. O projeto usa HTML, CSS e JavaScript puro, com inspiração na organização editorial e nas áreas para consumidores e lojistas vistas em sites do segmento. A marca, os produtos e os preços são originais e fictícios; não há vínculo com a Poytara.
 
-![Prévia do site Nativa](assets/aquario-hero.webp)
+![Prévia visual completa da interface Nativa — mockup](assets/preview-site.webp)
+
+*Mockup de apresentação baseado no HTML e no CSS do projeto; não é uma captura real de navegador.*
 
 ## Como abrir
 
@@ -32,6 +34,7 @@ Acesse `http://localhost:8000`.
 - `styles.css` — identidade visual, componentes e regras responsivas.
 - `app.js` — catálogo, filtros, busca, sacola e interações.
 - `assets/aquario-hero.webp` — imagem principal do aquário.
+- `assets/preview-site.webp` — mockup visual da página inicial para o README.
 
 ## Limites do protótipo
 
